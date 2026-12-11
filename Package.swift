@@ -19,7 +19,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.5.0-release.5")
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.5.0-release.6")
     ],
     targets: [
         .target(
@@ -33,8 +33,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationByteDanceAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bytedance-adapter/AppLovinMediationByteDanceAdapter-8.5.0.5.0.zip",
-            checksum: "253a0dca998707ce7f7b69b2f13e88d4d0c4d6e67ceae281cf627f2a571a54ad"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bytedance-adapter/AppLovinMediationByteDanceAdapter-8.5.0.6.0.zip",
+            checksum: "afe366246f8875edee427775e78013bc21c6eda58e8f7bee1e39c59b96a5627a"
         )
     ]
 )
